@@ -1,4 +1,4 @@
-# AI Field Developer Assessment
+# MCP Server Project
 
 Four local Python implementations for MCP tools and gateways. The project has no required cloud account or API key: its tests use mocks.
 
